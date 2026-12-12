@@ -1,14 +1,14 @@
 {
   "app": "LuxeImage",
-  "version": "1.4.0",
-  "notes": "Generative Edit, a camera on your phone, People and AI Denoise on the phone, and installer fixes.",
+  "version": "1.5.0",
+  "notes": "Import presets on your phone, and keep your presets in sync between phone and PC.",
   "android": {
     "url": "https://github.com/gatosolis/luxeimage-releases/raw/main/LuxeImage.apk",
-    "sha256": "0aa0ae8875c4db613e09fd6b1b8f199d0aa6d26ca5922ad02ef18963c5f3efbd",
-    "versionCode": 5
+    "sha256": "2bf6d259ec6b850fe9416b7cd3bbed12b7a99ef28b1fbda9a467cf7fbac31009",
+    "versionCode": 6
   },
   "windows": {
     "url": "https://github.com/gatosolis/luxeimage-releases/raw/main/LuxeImage-Setup.exe",
-    "sha256": "fa6e40df8e036878300405f2a4be926f63e75583d73d1ea70731591cb63f7e21"
+    "sha256": "c7ce5dac6db152d87885653dd8cf0b623250a85b7dfd6167d3a1688a640aadb7"
   }
 }
