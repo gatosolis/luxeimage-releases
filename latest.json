@@ -1,14 +1,14 @@
 {
   "app": "LuxeImage",
-  "version": "1.3.0",
-  "notes": "Generative Edit: describe a change and LuxeImage makes it. Take photos with the new camera on your phone.",
+  "version": "1.4.0",
+  "notes": "Generative Edit, a camera on your phone, People and AI Denoise on the phone, and installer fixes.",
   "android": {
     "url": "https://github.com/gatosolis/luxeimage-releases/raw/main/LuxeImage.apk",
-    "sha256": "1ea5aa89a45be6f6a4b8cf79b319adaff20d20d9550397732689ff5ac83cc393",
-    "versionCode": 4
+    "sha256": "0aa0ae8875c4db613e09fd6b1b8f199d0aa6d26ca5922ad02ef18963c5f3efbd",
+    "versionCode": 5
   },
   "windows": {
     "url": "https://github.com/gatosolis/luxeimage-releases/raw/main/LuxeImage-Setup.exe",
-    "sha256": "536ad50d51250c02a6fc9967afae328747038c15671834f3b233ef52083dc7e9"
+    "sha256": "fa6e40df8e036878300405f2a4be926f63e75583d73d1ea70731591cb63f7e21"
   }
 }
