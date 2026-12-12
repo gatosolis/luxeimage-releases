@@ -3,7 +3,7 @@
 
     python3 tools/update-feed.py 1.2.0 --notes "AI Erase and masks"
 
-LuxeImage (1.1.0 and newer) reads latest.json when it starts and offers the update when the version
+LuxeImage (1.2.0 and newer) reads latest.json when it starts and offers the update when the version
 here is newer than its own. The Android versionCode is read from the APK (needs aapt2 on PATH), or
 pass --code. Commit and push all three files together.
 """
