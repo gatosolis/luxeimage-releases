@@ -1,14 +1,14 @@
 {
   "app": "LuxeImage",
-  "version": "1.5.0",
-  "notes": "Import presets on your phone, and keep your presets in sync between phone and PC.",
+  "version": "1.6.0",
+  "notes": "A much smaller phone app: AI Erase, Sky masks and People download their AI model the first time you use them. Plus quick save to your phone and fixed Export options.",
   "android": {
     "url": "https://github.com/gatosolis/luxeimage-releases/raw/main/LuxeImage.apk",
-    "sha256": "2bf6d259ec6b850fe9416b7cd3bbed12b7a99ef28b1fbda9a467cf7fbac31009",
-    "versionCode": 6
+    "sha256": "0948fa350ae59378100ad9cf8ef7d40d18c39387591fae55bcc661c5f7a5dd4f",
+    "versionCode": 8
   },
   "windows": {
     "url": "https://github.com/gatosolis/luxeimage-releases/raw/main/LuxeImage-Setup.exe",
-    "sha256": "c7ce5dac6db152d87885653dd8cf0b623250a85b7dfd6167d3a1688a640aadb7"
+    "sha256": "98862d9a5ed771ae9cfbf2b7dcc58dc7383d7b057549e33cf4232ce1f6e796e8"
   }
 }
