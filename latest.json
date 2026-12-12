@@ -1,0 +1,14 @@
+{
+  "app": "LuxeImage",
+  "version": "1.0.0",
+  "notes": "",
+  "android": {
+    "url": "https://github.com/gatosolis/luxeimage-releases/raw/main/LuxeImage.apk",
+    "sha256": "2355c690a53400c4c51573b07b8d8e82da402c3d310aaee4125f7cfbb127fe27",
+    "versionCode": 1
+  },
+  "windows": {
+    "url": "https://github.com/gatosolis/luxeimage-releases/raw/main/LuxeImage-Setup.exe",
+    "sha256": "5986cd1d30999c7cd2ea50d588b5d12ca8594c5bf6de5c9a487582164405bf23"
+  }
+}
