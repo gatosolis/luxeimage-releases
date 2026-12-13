@@ -14,7 +14,7 @@ import argparse, datetime, hashlib, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ID = "LuxeSoft.LuxeImage"
-SCHEMA = "1.12.0"
+SCHEMA = "1.28.0"
 
 
 def sha256(path):
