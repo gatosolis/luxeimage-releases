@@ -14,6 +14,16 @@ Checksums are in [SHA256SUMS.txt](SHA256SUMS.txt). Questions: see [luxesoft.co](
 
 ## Updates
 
-LuxeImage 1.2.0 and newer read [latest.json](latest.json) when they start and offer "Update" when it names a newer version. Nothing needs uninstalling: Android installs the new APK over the old app after you tap **Update**, and Windows installs and reopens LuxeImage by itself.
+LuxeImage keeps itself up to date; nothing needs uninstalling.
 
-To publish a new build: replace `LuxeImage.apk` and `LuxeImage-Setup.exe`, run `python3 tools/update-feed.py <version> --notes "What's new"`, and commit all the changed files together.
+- **Windows:** LuxeImage 1.8.0 and newer download a new version quietly and install it when you close the app, so the next launch is the new version (Settings › General › "Install updates automatically" turns this off; then it asks first). You can also install and update it with winget: `winget install LuxeSoft.LuxeImage`, then `winget upgrade LuxeSoft.LuxeImage`.
+- **Android:** 1.8.0 and newer update their app content by themselves, like a web app: the new version downloads on Wi-Fi (on mobile data it asks first) and starts the next time you open LuxeImage. Only releases that change the Android app itself still show **Update**, which opens Android's installer.
+
+Every download is checked against the SHA-256 in [latest.json](latest.json) and only ever comes from this repository.
+
+## Publishing a release
+
+1. Replace `LuxeImage.apk` and `LuxeImage-Setup.exe`, and add the web bundle the Android build makes as `web/luxeimage-web-<version>.zip`.
+2. `python3 tools/update-feed.py <version> --notes "What's new" --web web/luxeimage-web-<version>.zip` (add `--shell-changed` when the Android Java side changed).
+3. Commit everything together.
+4. `python3 tools/winget.py <version> --ref <that commit's sha> --notes "What's new"` writes the winget manifests under `winget/`; submit that folder to microsoft/winget-pkgs.
