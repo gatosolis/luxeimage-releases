@@ -1,14 +1,14 @@
 {
   "app": "LuxeImage",
-  "version": "1.6.0",
-  "notes": "A much smaller phone app: AI Erase, Sky masks and People download their AI model the first time you use them. Plus quick save to your phone and fixed Export options.",
+  "version": "1.7.0",
+  "notes": "JPEG edits now hit as hard as Lightroom: Shadows, Blacks, Whites, Contrast, Clarity, Vibrance and Temperature are much stronger on JPEGs and phone photos. RAW photos look the same.",
   "android": {
     "url": "https://github.com/gatosolis/luxeimage-releases/raw/main/LuxeImage.apk",
-    "sha256": "0948fa350ae59378100ad9cf8ef7d40d18c39387591fae55bcc661c5f7a5dd4f",
-    "versionCode": 8
+    "sha256": "5f72f806b9eccd35e79906d49dfd064659b82a419dc00c7c95149c3466babb3d",
+    "versionCode": 9
   },
   "windows": {
     "url": "https://github.com/gatosolis/luxeimage-releases/raw/main/LuxeImage-Setup.exe",
-    "sha256": "98862d9a5ed771ae9cfbf2b7dcc58dc7383d7b057549e33cf4232ce1f6e796e8"
+    "sha256": "c265183c03f3680848ca7a902001dbf6378889c7100f02a3b5d9fed3603a5dd4"
   }
 }
