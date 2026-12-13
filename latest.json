@@ -1,21 +1,21 @@
 {
   "app": "LuxeImage",
   "version": "1.8.0",
-  "notes": "LuxeImage now updates itself. On Windows, new versions download quietly and install when you close the app (and LuxeImage is on winget). On Android, updates download on Wi-Fi and start the next time you open the app, with no install prompt.",
+  "notes": "Color sliders (Temp, Tint, Vibrance, Saturation) follow your finger again on the phone; before, they snapped back when you dragged them.",
   "android": {
     "url": "https://github.com/gatosolis/luxeimage-releases/raw/main/LuxeImage.apk",
-    "sha256": "467c47d719758e570d04f7301dc219c0bfd02449c87f125157fc250126d4bae8",
-    "versionCode": 10
+    "sha256": "eeb09ff2d2f192ebea596fccaaa954066cb75ce2e38934dbc315d5b02c9544c6",
+    "versionCode": 11
   },
   "windows": {
     "url": "https://github.com/gatosolis/luxeimage-releases/raw/main/LuxeImage-Setup.exe",
     "sha256": "5ac9fac996f286e3f7e0c43352c966540c160c1a592f7771e05b5b500f6361dd"
   },
   "web": {
-    "version": "1.8.0",
-    "url": "https://raw.githubusercontent.com/gatosolis/luxeimage-releases/main/web/luxeimage-web-1.8.0.zip",
-    "sha256": "6d30543bd69527daac6b212bc484674aed6f81e90b8bb503d8ee68ea754c4c2e",
+    "version": "1.8.1",
+    "url": "https://raw.githubusercontent.com/gatosolis/luxeimage-releases/main/web/luxeimage-web-1.8.1.zip",
+    "sha256": "7527246720bc243daf77297572fdeb4327dfb729be0f7008ed4ad7e019f68742",
     "minCode": 10,
-    "size": 19340116
+    "size": 19341382
   }
 }
