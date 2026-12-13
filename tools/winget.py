@@ -3,8 +3,9 @@
 
     python3 tools/winget.py 1.8.0 --notes "What's new"
 
-winget needs an installer link that never changes, so it points at the release's git tag (v1.8.0), not
-main: tag the release commit (`git tag v1.8.0 && git push origin v1.8.0`) before submitting. The files
+winget needs an installer link that never changes, so it points at a fixed commit, not main: pass
+--ref <commit sha> (the commit that added this LuxeImage-Setup.exe; it stays reachable through its pull
+request even after a squash merge) or a tag (default v<version>, if you pushed one). The files
 land in winget/manifests/l/LuxeSoft/LuxeImage/<version>/; copy that folder into a fork of
 microsoft/winget-pkgs (same path) and open a pull request there, or run
 `wingetcreate update LuxeSoft.LuxeImage -v <version> -u <url> --submit` on Windows.
@@ -32,11 +33,14 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("version")
     ap.add_argument("--notes", default="")
+    ap.add_argument("--ref", help="commit sha or tag holding this installer (default v<version>)")
     a = ap.parse_args()
     if not re.fullmatch(r"\d+(\.\d+){0,3}", a.version):
         sys.exit("version must look like 1.8.0")
+    if a.ref and not re.fullmatch(r"[0-9A-Za-z._-]+", a.ref):
+        sys.exit("--ref must be a commit sha or tag name")
     v = a.version
-    url = f"https://github.com/gatosolis/luxeimage-releases/raw/v{v}/LuxeImage-Setup.exe"
+    url = f"https://github.com/gatosolis/luxeimage-releases/raw/{a.ref or 'v' + v}/LuxeImage-Setup.exe"
     digest = sha256(os.path.join(ROOT, "LuxeImage-Setup.exe"))
     out = os.path.join(ROOT, "winget", "manifests", "l", "LuxeSoft", "LuxeImage", v)
     os.makedirs(out, exist_ok=True)

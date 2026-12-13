@@ -25,5 +25,5 @@ Every download is checked against the SHA-256 in [latest.json](latest.json) and 
 
 1. Replace `LuxeImage.apk` and `LuxeImage-Setup.exe`, and add the web bundle the Android build makes as `web/luxeimage-web-<version>.zip`.
 2. `python3 tools/update-feed.py <version> --notes "What's new" --web web/luxeimage-web-<version>.zip` (add `--shell-changed` when the Android Java side changed).
-3. Commit everything together, then tag it: `git tag v<version> && git push origin v<version>`.
-4. `python3 tools/winget.py <version> --notes "What's new"` writes the winget manifests under `winget/`; submit that folder to microsoft/winget-pkgs.
+3. Commit everything together.
+4. `python3 tools/winget.py <version> --ref <that commit's sha> --notes "What's new"` writes the winget manifests under `winget/`; submit that folder to microsoft/winget-pkgs.
