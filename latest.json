@@ -1,21 +1,22 @@
 {
   "app": "LuxeImage",
   "version": "1.9.0",
-  "notes": "New quick tools: one-tap Enhance with suggestions, 12 Looks, Touch up (skin, eyes, teeth), Face light, Sky styles and Straighten. Markup lets you draw, add text and emoji, and blur private parts. Make stickers from photos, find look-alike and blurry shots with Clean up, see On this day memories, and make Collages.",
+  "notes": "1.9.1 (Android): a cleaner, smaller editor, so the photo gets most of the screen (compare moved to a button at the top: hold it to see the original, tap it for side by side). Sliders are precise: a tap moves one point toward the tap, a drag moves from where the slider is, and nothing else on screen flickers. Light haptic ticks on taps and slider steps. The app no longer redraws nonstop while idle, so it runs cooler and edits render faster.",
   "android": {
     "url": "https://github.com/gatosolis/luxeimage-releases/raw/main/LuxeImage.apk",
-    "sha256": "c6521ef45ca7030895a454cf27cc76b9a79c0e28c6a28ea6267dd102672e5463",
-    "versionCode": 12
+    "sha256": "e7d930213e4c1c0d94349d5652e18d61a85fe20e3f256dd151aa16ace26f58a9",
+    "versionCode": 13,
+    "version": "1.9.1"
   },
   "windows": {
     "url": "https://github.com/gatosolis/luxeimage-releases/raw/main/LuxeImage-Setup.exe",
     "sha256": "fc1c9ba43e86df8925936b2b7d71ac32ae5ab7e7e13a18ce49b81fb1d766e3eb"
   },
   "web": {
-    "version": "1.9.0",
-    "url": "https://raw.githubusercontent.com/gatosolis/luxeimage-releases/main/web/luxeimage-web-1.9.0.zip",
-    "sha256": "b90a6b534790c5c82d8929a7db09c46915e5e2f782d2c95bf4710304c9f4099d",
-    "minCode": 10,
-    "size": 19875372
+    "version": "1.9.1",
+    "url": "https://raw.githubusercontent.com/gatosolis/luxeimage-releases/main/web/luxeimage-web-1.9.1.zip",
+    "sha256": "02efe2f929439ed5134300d454cb418d1d399c852738b114e33f20dbddb0b454",
+    "minCode": 13,
+    "size": 19883008
   }
 }
