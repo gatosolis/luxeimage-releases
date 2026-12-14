@@ -1,3 +1,3 @@
-cfcdb049ea03d5974e9d358ec13369ebe2eecadeee8ba30cf04f115ac12e54a9  LuxeImage.apk
+e7d930213e4c1c0d94349d5652e18d61a85fe20e3f256dd151aa16ace26f58a9  LuxeImage.apk
 fc1c9ba43e86df8925936b2b7d71ac32ae5ab7e7e13a18ce49b81fb1d766e3eb  LuxeImage-Setup.exe
-5a0df3d2681fdbe88b53141e8433eac2139a6fede389e19eb26b4183a562c542  web/luxeimage-web-1.9.1.zip
+02efe2f929439ed5134300d454cb418d1d399c852738b114e33f20dbddb0b454  web/luxeimage-web-1.9.1.zip
