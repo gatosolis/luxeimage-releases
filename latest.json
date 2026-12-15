@@ -1,22 +1,22 @@
 {
   "app": "LuxeImage",
-  "version": "1.9.0",
-  "notes": "1.9.2 (Android): Nikon NEF and other big RAW photos now export in the background. The app no longer freezes while it saves a full-size photo, uses less memory doing it, and no longer crashes when you export one large RAW after another. Also new since 1.9.0: a cleaner, smaller editor, so the photo gets most of the screen (hold the compare button at the top to see the original, tap it for side by side). Sliders are precise: a tap moves one point toward the tap, a drag moves from where the slider is. Light haptic ticks on taps and slider steps, and the app no longer redraws nonstop while idle.",
+  "version": "1.10.0",
+  "notes": "New Gemini edits: describe a change in your own words and keep refining it, with every step saved so you can go back. Also Expand a photo beyond its edges, turn day into night, redraw it in an art style, or swap the background (uses your own Gemini key). On phones, a new simple AI-first editor is the default, with a switch to the full Pro editor, and editing is smoother: previews render in the background and sliders respond faster.",
   "android": {
     "url": "https://github.com/gatosolis/luxeimage-releases/raw/main/LuxeImage.apk",
-    "sha256": "9f130a20d0e17c7a72123777fe60ae04b1d330159fb86880b0753a62eed5d133",
-    "versionCode": 14,
-    "version": "1.9.2"
+    "sha256": "f4543e40f295b3e43966853fe073deb63dd6f1bfe5502ead41cdc295748de6b4",
+    "versionCode": 16,
+    "version": "1.10.0"
   },
   "windows": {
     "url": "https://github.com/gatosolis/luxeimage-releases/raw/main/LuxeImage-Setup.exe",
-    "sha256": "fc1c9ba43e86df8925936b2b7d71ac32ae5ab7e7e13a18ce49b81fb1d766e3eb"
+    "sha256": "d066cfd12ff8dce0d4bf49be3393ef765e388f13935334451a84bc768184885e"
   },
   "web": {
-    "version": "1.9.2",
-    "url": "https://raw.githubusercontent.com/gatosolis/luxeimage-releases/main/web/luxeimage-web-1.9.2.zip",
-    "sha256": "0430ae6dea94b6730d5330dd249d1fdb09cc7c2735f88ada73ff91ada4d51f3c",
+    "version": "1.10.0",
+    "url": "https://raw.githubusercontent.com/gatosolis/luxeimage-releases/main/web/luxeimage-web-1.10.0.zip",
+    "sha256": "52b1b6bf3a16dc6b815e59335d90f2353c274cd532bc921d88d51833e226032b",
     "minCode": 13,
-    "size": 19360228
+    "size": 19519404
   }
 }
