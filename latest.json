@@ -1,22 +1,22 @@
 {
   "app": "LuxeImage",
   "version": "1.10.0",
-  "notes": "New Gemini edits: describe a change in your own words and keep refining it, with every step saved so you can go back. Also Expand a photo beyond its edges, turn day into night, redraw it in an art style, or swap the background (uses your own Gemini key). On phones, a new simple AI-first editor is the default, with a switch to the full Pro editor, and editing is smoother: previews render in the background and sliders respond faster.",
+  "notes": "A new icon on Android. New Gemini edits: describe a change in your own words and keep refining it, with every step saved so you can go back. Also Expand a photo beyond its edges, turn day into night, redraw it in an art style, or swap the background (uses your own Gemini key). On phones, a new simple AI-first editor is the default, with a switch to the full Pro editor, and editing is smoother: previews render in the background and sliders respond faster.",
   "android": {
     "url": "https://github.com/gatosolis/luxeimage-releases/raw/main/LuxeImage.apk",
-    "sha256": "f4543e40f295b3e43966853fe073deb63dd6f1bfe5502ead41cdc295748de6b4",
-    "versionCode": 16,
-    "version": "1.10.0"
+    "sha256": "243c21b40963b5ccb6a9ac91ddc725772e09009f4cdfb5d8726d654544711896",
+    "versionCode": 17,
+    "version": "1.10.1"
   },
   "windows": {
     "url": "https://github.com/gatosolis/luxeimage-releases/raw/main/LuxeImage-Setup.exe",
     "sha256": "d066cfd12ff8dce0d4bf49be3393ef765e388f13935334451a84bc768184885e"
   },
   "web": {
-    "version": "1.10.0",
-    "url": "https://raw.githubusercontent.com/gatosolis/luxeimage-releases/main/web/luxeimage-web-1.10.0.zip",
+    "version": "1.10.1",
+    "url": "https://raw.githubusercontent.com/gatosolis/luxeimage-releases/main/web/luxeimage-web-1.10.1.zip",
     "sha256": "52b1b6bf3a16dc6b815e59335d90f2353c274cd532bc921d88d51833e226032b",
-    "minCode": 13,
+    "minCode": 17,
     "size": 19519404
   }
 }
