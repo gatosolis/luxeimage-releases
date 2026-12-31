@@ -10,7 +10,7 @@
   },
   "windows": {
     "url": "https://github.com/gatosolis/luxeimage-releases/raw/main/LuxeImage-Setup.exe",
-    "sha256": "d066cfd12ff8dce0d4bf49be3393ef765e388f13935334451a84bc768184885e"
+    "sha256": "8add7f7c0c73b33f2d989f19fcfdd4dda924525754f3afe6a7a407385d85a722"
   },
   "web": {
     "version": "1.10.1",
